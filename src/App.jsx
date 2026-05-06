@@ -303,7 +303,7 @@ export default function App() {
               <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
                 {[...Array(limit)].map((_, i) => (
                   <div key={i} className="bg-white rounded-2xl border border-gray-100 overflow-hidden animate-pulse">
-                    <div className="aspect-[4/3] bg-gray-200" />
+                    <div className="aspect-4/3 bg-gray-200" />
                     <div className="p-5 space-y-3">
                       <div className="h-4 bg-gray-200 rounded w-1/3" />
                       <div className="h-5 bg-gray-200 rounded w-3/4" />
@@ -350,7 +350,7 @@ export default function App() {
                       className="group bg-white rounded-2xl border border-gray-100 overflow-hidden hover:shadow-lg hover:border-gray-200 transition-all duration-300 flex flex-col"
                     >
                       {/* Image */}
-                      <div className="relative aspect-[4/3] bg-gray-100 overflow-hidden cursor-pointer" onClick={() => setQuickView(product)}>
+                      <div className="relative aspect-4/3 bg-gray-100 overflow-hidden cursor-pointer" onClick={() => setQuickView(product)}>
                         <img
                           src={product.thumbnail}
                           alt={product.title}
